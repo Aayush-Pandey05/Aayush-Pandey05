@@ -115,12 +115,24 @@
 
 ---
 
-## 📈 Contribution Stats
+## 📈 Profile Stats
 
 <div align="center">
-  
-![Profile Views](https://komarev.com/ghpvc/?username=Aayush-Pandey05&color=blueviolet&style=for-the-badge)
-[![Followers](https://img.shields.io/github/followers/Aayush-Pandey05?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917)](https://github.com/Aayush-Pandey05)
+
+![Profile Views](https://komarev.com/ghpvc/?username=Aayush-Pandey05&color=blueviolet&style=for-the-badge&label=Profile+Views)
+![GitHub followers](https://img.shields.io/github/followers/Aayush-Pandey05?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917)
+![GitHub User's stars](https://img.shields.io/github/stars/Aayush-Pandey05?style=for-the-badge&logo=github&color=ffca28&labelColor=1c1917)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💫 Current Focus
+🔭 Building **AI-integrated web applications**  
+🌱 Exploring **Advanced Machine Learning** and **LangChain**  
+🎯 Contributing to **Open Source Projects**  
 
 </div>
 
