@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 421" width="1040" height="421" role="img">
-<title>96 contributions over 17 days, 28 Dec 2025 to 1 Jan 2027</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 482" width="1040" height="482" role="img">
+<title>97 contributions over 17 days, 28 Dec 2025 to 1 Jan 2027</title>
 <style>
 text {font: 15px 'Segoe UI',Arial,sans-serif;fill:#c4c0df}
 .num {font-size:31px;font-weight:700;fill:#fff}
 .tag {font:bold 15px monospace;letter-spacing:2px;fill:#60f4dc}
 @media (prefers-reduced-motion:no-preference){.lit{animation:pulse 6s infinite}@keyframes pulse{0%,12%,100%{opacity:1}5%{opacity:.55}}}
 </style>
-<rect width="1040" height="421" rx="20" fill="#111128"/>
+<rect width="1040" height="482" rx="20" fill="#111128"/>
 <text x="28" y="34" class="tag">GITHUB ACTIVITY</text>
 <text x="1010" y="34" text-anchor="end">28 Dec 2025 – 1 Jan 2027</text>
-<text x="28" y="81" class="num">96</text><text x="28" y="105">Contributions</text>
+<text x="28" y="81" class="num">97</text><text x="28" y="105">Contributions</text>
 <text x="196" y="81" class="num">17</text><text x="196" y="105">Active days</text>
 <text x="364" y="81" class="num">3 days</text><text x="364" y="105">Longest streak</text>
-<text x="532" y="81" class="num">82</text><text x="532" y="105">Commits</text>
+<text x="532" y="81" class="num">83</text><text x="532" y="105">Commits</text>
 <text x="700" y="81" class="num">9</text><text x="700" y="105">Pull requests</text>
 <text x="868" y="81" class="num">0</text><text x="868" y="105">Issues opened</text>
 <text x="20" y="190">Mon</text><text x="20" y="226">Wed</text><text x="20" y="262">Fri</text>
@@ -398,7 +398,7 @@ text {font: 15px 'Segoe UI',Arial,sans-serif;fill:#c4c0df}
 <rect x="995.2" y="213" width="15" height="15" rx="3" fill="#242341"/>
 <rect x="995.2" y="231" width="15" height="15" rx="3" fill="#242341"/>
 <rect x="995.2" y="249" width="15" height="15" rx="3" fill="#60f4dc" class="lit" style="animation-delay:-1.32s"/>
-<text x="28" y="313">36 public non-fork repos   ·   6 stars earned   ·   1 followers</text>
+<text x="28" y="313">36 public non-fork repos   ·   6 stars earned   ·   1 follower</text>
 <text x="818" y="313">Less</text><rect x="861" y="300" width="15" height="15" rx="3" fill="#242341"/><rect x="881" y="300" width="15" height="15" rx="3" fill="#473a83"/><rect x="901" y="300" width="15" height="15" rx="3" fill="#8254dc"/><rect x="921" y="300" width="15" height="15" rx="3" fill="#ea77bd"/><rect x="941" y="300" width="15" height="15" rx="3" fill="#60f4dc"/><text x="966" y="313">More</text>
 <path d="M28 339H1012" stroke="#383458"/>
 <text class="tag" x="28" y="386">TOP LANGUAGES</text>
@@ -406,4 +406,10 @@ text {font: 15px 'Segoe UI',Arial,sans-serif;fill:#c4c0df}
 <circle cx="445" cy="380" r="6" fill="#ea77bd"/><text x="459" y="386" style="font-size:17px">Python · 6 repos</text>
 <circle cx="642" cy="380" r="6" fill="#8254dc"/><text x="656" y="386" style="font-size:17px">TypeScript · 3 repos</text>
 <circle cx="839" cy="380" r="6" fill="#473a83"/><text x="853" y="386" style="font-size:17px">HTML · 2 repos</text>
+<path d="M28 412H1012" stroke="#383458"/>
+<text class="tag" x="28" y="452">CONTRIBUTIONS</text>
+<text x="242" y="452" style="font-size:17px">2024 <tspan dx="7" fill="#60f4dc" font-weight="bold">78</tspan></text>
+<text x="439" y="452" style="font-size:17px">2025 <tspan dx="7" fill="#60f4dc" font-weight="bold">244</tspan></text>
+<text x="636" y="452" style="font-size:17px">2026 <tspan dx="7" fill="#60f4dc" font-weight="bold">58</tspan></text>
+<text x="833" y="452" style="font-size:17px">2027 YTD <tspan dx="7" fill="#60f4dc" font-weight="bold">39</tspan></text>
 </svg>
