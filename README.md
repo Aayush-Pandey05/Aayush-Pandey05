@@ -1,34 +1,60 @@
-# Aayush Pandey
+<img src="./assets/skyline.svg" width="100%" alt="Aayush Pandey · Full-stack developer in India · Real-time systems and applied AI">
 
-**Full-stack developer · India**
+<p align="center">
+  <a href="https://www.linkedin.com/in/aayush-pandey-4240952b5/"><img src="./assets/linkedin.svg" width="141" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://leetcode.com/u/aAyU420/"><img src="./assets/leetcode.svg" width="141" alt="LeetCode"></a>
+  &nbsp;
+  <a href="mailto:aayushpandeydsce23@gmail.com"><img src="./assets/email.svg" width="141" alt="Email Aayush"></a>
+</p>
 
-I build web applications with TypeScript, Node.js and Python. Two problems I keep coming back to are how to deliver live updates to the right people and how to make data analysis easier to follow.
+I build web apps with **TypeScript, Node.js and Python**. Two questions drive my recent work. How do you get a live update to exactly the right viewers? And when an AI answers a question about a dataset, how can you check its work?
 
-[LinkedIn](https://www.linkedin.com/in/aayush-pandey-4240952b5/) · [Email](mailto:aayushpandeydsce23@gmail.com) · [LeetCode](https://leetcode.com/u/aAyU420/)
-
-## Selected work
+## Selected projects
 
 ### [Live sports broadcasting](https://github.com/Aayush-Pandey05/Web-Sockets_Project)
 
-One match announcement goes to everyone. A play goes only to people following that match. The backend uses Express, WebSockets and PostgreSQL, with tests that check the messages two viewers receive when they follow different matches.
+Every connected viewer hears about a new match. Only people following that match receive the play-by-play. I wrote a [two-viewer test](https://github.com/Aayush-Pandey05/Web-Sockets_Project/blob/main/test/websocket.test.js) to check what happens when someone subscribes twice or stops following mid-game.
 
-[Run the demo](https://github.com/Aayush-Pandey05/Web-Sockets_Project#quick-start) · [Read the protocol](https://github.com/Aayush-Pandey05/Web-Sockets_Project/blob/main/docs/API.md) · [See the test suite](https://github.com/Aayush-Pandey05/Web-Sockets_Project/tree/main/test)
+**Node.js · WebSockets · Express · PostgreSQL · Drizzle**<br>
+[Run the demo](https://github.com/Aayush-Pandey05/Web-Sockets_Project#quick-start) · [Explore the protocol](https://github.com/Aayush-Pandey05/Web-Sockets_Project/blob/main/docs/API.md) · [See what's next](https://github.com/Aayush-Pandey05/Web-Sockets_Project/blob/main/ROADMAP.md)
 
 ### [Multi-agent data analyst](https://github.com/Aayush-Pandey05/Major_Project)
 
-A Next.js interface for asking questions about spreadsheets and SQL data. A NestJS gateway connects the client to Python agents for queries, statistics and visualization. The architecture notes explain how a request moves through the system.
+Ask questions about a spreadsheet or SQL database in plain English. A NestJS gateway connects the interface to Python agents that handle queries, statistics, visualization and synthesis. Start with the orchestrator to see how the agents divide a task.
 
-[Architecture](https://github.com/Aayush-Pandey05/Major_Project/blob/main/docs/architecture.md) · [Agent implementations](https://github.com/Aayush-Pandey05/Major_Project/tree/main/backend2/app/agents)
+**Next.js · NestJS · FastAPI · LangGraph · Plotly**<br>
+[System architecture](https://github.com/Aayush-Pandey05/Major_Project/blob/main/docs/architecture.md) · [Orchestrator](https://github.com/Aayush-Pandey05/Major_Project/blob/main/backend2/app/agents/orchestrator/agent.py) · [Data access policy](https://github.com/Aayush-Pandey05/Major_Project/blob/main/docs/read-only-data-policy.md)
 
-## More projects
+| More projects | What you'll find | Built with |
+| --- | --- | --- |
+| [Socially](https://github.com/Aayush-Pandey05/Socially) | A social feed with image posts, comments and notifications | Next.js, Prisma, Clerk |
+| [Jal Setu](https://github.com/Aayush-Pandey05/SIH) | A tool for assessing rainwater harvesting options | React, Node.js, Python |
+| [Chatify](https://github.com/Aayush-Pandey05/Chat-App) | Direct messages, online presence and saved conversations | React, Socket.IO, MongoDB |
+| [Meet Summarizer](https://github.com/Aayush-Pandey05/reccursive-hack) | A Chrome extension that turns meeting transcripts into summaries and action items | React, Express, OpenAI, Google APIs |
 
-| Project | What to explore |
+## GitHub activity
+
+<a href="https://github.com/Aayush-Pandey05?tab=overview"><img src="./assets/activity.svg" width="100%" alt="GitHub contribution calendar, active days, longest streak, commits, pull requests, issues, stars, followers, top languages and yearly totals"></a>
+
+[Updated daily by GitHub Actions](https://github.com/Aayush-Pandey05/Aayush-Pandey05/actions/workflows/profile.yml). The top row covers the dates shown. Language counts use the primary language of each public, non-fork repository. The last row compares calendar years.
+
+## Tech stack
+
+| Area | Languages, frameworks and tools |
 | --- | --- |
-| [Socially](https://github.com/Aayush-Pandey05/Socially) | How posts, comments and notifications fit together in Next.js and PostgreSQL |
-| [Jal Setu](https://github.com/Aayush-Pandey05/SIH) | A rainwater harvesting assessment tool with a React interface and Python service |
-| [Chatify](https://github.com/Aayush-Pandey05/Chat-App) | Direct messaging and online presence with Socket.IO and MongoDB |
-| [Meet Summarizer](https://github.com/Aayush-Pandey05/reccursive-hack) | A Chrome extension that turns meeting transcripts into summaries and action items |
+| Languages | TypeScript, JavaScript, Python, C++, C, SQL, HTML, CSS |
+| Frontend | React, Next.js, Vite, Tailwind CSS, shadcn/ui, Material UI, Zustand, React Router |
+| Animation & 3D | Three.js, React Three Fiber, GSAP, Framer Motion, A-Frame |
+| APIs & real time | Node.js, Express, NestJS, FastAPI, Flask, REST, WebSockets, Socket.IO |
+| Data & storage | PostgreSQL, MongoDB, Firebase, Prisma, Drizzle, Mongoose, SQLAlchemy, Chroma |
+| AI & machine learning | LangChain, LangGraph, OpenAI, Gemini, scikit-learn, XGBoost, TensorFlow |
+| Analysis & charts | pandas, NumPy, SciPy, Plotly, Recharts, SHAP |
+| Auth & integrations | Clerk, JWT, Passport, Cloudinary, UploadThing, Chrome Extensions, Google Workspace APIs |
+| Development & testing | Git, GitHub Actions, Docker, Linux, Node test runner, Jest, pytest, Postman, VS Code, Figma |
 
 ## Learning in public
 
-My [LangChain examples](https://github.com/Aayush-Pandey05/Langchain) progress from a single model call to document retrieval. I also keep a [C++ problem collection](https://github.com/Aayush-Pandey05/DSA) organized by data structure and algorithm.
+I keep my [C++ solutions](https://github.com/Aayush-Pandey05/DSA) organized by topic and my [LangChain experiments](https://github.com/Aayush-Pandey05/Langchain) in the order I worked through them, from one model call to document retrieval.
+
+[LinkedIn](https://www.linkedin.com/in/aayush-pandey-4240952b5/) · [LeetCode @aAyU420](https://leetcode.com/u/aAyU420/) · [aayushpandeydsce23@gmail.com](mailto:aayushpandeydsce23@gmail.com)
